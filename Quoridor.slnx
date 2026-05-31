@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Quoridor.Cli/Quoridor.Cli.fsproj" />
+    <Project Path="src/Quoridor.Core/Quoridor.Core.fsproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Quoridor.Tests/Quoridor.Tests.fsproj" />
+  </Folder>
+</Solution>
